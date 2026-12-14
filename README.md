@@ -6,7 +6,7 @@ Practising end-to-end UI test automation with **Playwright** and **JavaScript**.
 
 ## What's covered
 - Login tests (valid and invalid credentials) on [SauceDemo](https://www.saucedemo.com)
-- Dropdowns, custom dropdowns, checkboxes and alerts
+
 - User-facing locators (`getByRole`, `getByPlaceholder`) and assertions (`expect`)
 - Tests run automatically on every push with GitHub Actions
 
